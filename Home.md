@@ -1,5 +1,7 @@
 ```
 #include <stdatomic.h>
+#include <stdio.h>
+#include <unistd.h>
 #include <pthread.h>
 
 void test_increase_delta(atomic_int *p, int delta)
